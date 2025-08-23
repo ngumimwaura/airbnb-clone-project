@@ -151,5 +151,5 @@
   # Potential Tools:
     a) GitHub Actions – for automating testing, building, and deployment workflows directly from the GitHub repository.
     b) Docker – for containerizing the application, ensuring consistent environments across machines.
-    c) Kubernetes (optional, for scaling) – to manage containerized applications in production.
-    d) Vercel/Netlify/Render (for frontend) and AWS/GCP/Azure (for backend & databases) – for cloud hosting and deployment.
+    c) Kubernetes – to manage containerized applications in production.
+    d) AWS/GCP/Azure – for cloud hosting and deployment.
